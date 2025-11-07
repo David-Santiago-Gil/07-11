@@ -1,0 +1,173 @@
+/* Variables de Estilo */
+:root {
+    --color-bg-oscuro: #111111;
+    --color-bg-contenedor: #000000;
+    --color-form-fondo: #222222;
+    --color-acento-rojo: #ff073a; /* Rojo Puro Final */
+    --color-texto-claro: #E0E0E0;
+    --color-texto-input: #FFFFFF;
+    --sombra-fuerte: 0 0 5px var(--color-acento-rojo), 0 0 10px var(--color-acento-rojo);
+    --sombra-suave: 0 0 3px rgba(255, 7, 58, 0.7);
+}
+
+body {
+    font-family: 'Arial', sans-serif; 
+    background-color: var(--color-bg-oscuro);
+    color: var(--color-texto-claro);
+    display: flex;
+    flex-direction: column; /* Necesario para que el footer se quede abajo */
+    justify-content: flex-start; /* Alineación superior */
+    min-height: 100vh;
+    margin: 0;
+    padding: 0; 
+    box-sizing: border-box;
+}
+
+.contenedor-principal {
+    width: 100%;
+    max-width: 600px;
+    background-color: var(--color-bg-contenedor);
+    border: 1px solid var(--color-acento-rojo);
+    box-shadow: var(--sombra-suave);
+    border-radius: 8px;
+    overflow: hidden;
+    margin: 20px auto; /* Centrar y dar espacio */
+}
+
+/* --- CABECERA --- */
+.cabecera {
+    background-color: var(--color-acento-rojo);
+    color: var(--color-bg-contenedor);
+    padding: 25px 20px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.4em;
+    box-shadow: 0 5px 15px rgba(255, 7, 58, 0.4); 
+    margin-bottom: 20px;
+}
+.cabecera h1 {
+    margin: 0;
+    text-shadow: 1px 1px 2px #000;
+}
+
+/* --- FORMULARIO --- */
+.formulario-registro {
+    background-color: var(--color-form-fondo);
+    padding: 30px;
+    border-radius: 6px;
+    margin: 0 20px 20px 20px;
+    box-shadow: var(--sombra-suave);
+}
+.formulario-registro h2 {
+    color: var(--color-acento-rojo);
+    border-bottom: 2px solid var(--color-acento-rojo);
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+    text-shadow: var(--sombra-suave);
+    text-align: center;
+}
+
+.campo {
+    margin-bottom: 20px;
+}
+
+label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: var(--color-texto-claro);
+    display: block;
+}
+
+input[type="text"], 
+input[type="email"], 
+input[type="number"], 
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    background-color: #0d0d0d;
+    color: var(--color-texto-input);
+    border: 1px solid var(--color-acento-rojo); 
+    border-radius: 4px;
+    box-sizing: border-box;
+    box-shadow: 0 0 3px var(--color-acento-rojo) inset;
+    outline: none;
+    transition: all 0.2s;
+}
+
+input:focus, select:focus, textarea:focus {
+    color: white; 
+    box-shadow: 0 0 8px var(--color-acento-rojo);
+}
+
+/* Estilo para el contador de descripción */
+#contador {
+    font-size: 0.8em;
+    color: #888;
+    text-align: right;
+    display: block;
+    margin-top: 5px;
+}
+
+/* --- Estilo para los mensajes de error --- */
+.error {
+    color: var(--color-acento-rojo); 
+    font-size: 0.9em;
+    display: block;
+    margin-top: 5px;
+    font-weight: bold;
+    text-shadow: 0 0 2px rgba(255, 7, 58, 0.5); 
+}
+
+/* --- Botones --- */
+.botones {
+    text-align: center;
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.botones button {
+    padding: 10px 25px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1.1em;
+    transition: all 0.2s;
+}
+
+#btnEnviar {
+    background-color: var(--color-acento-rojo);
+    color: var(--color-bg-base);
+    box-shadow: var(--sombra-fuerte);
+}
+
+#btnEnviar:hover {
+    background-color: #ff3d61; 
+    box-shadow: 0 0 10px var(--color-acento-rojo), 0 0 20px var(--color-acento-rojo);
+}
+
+#btnBorrar {
+    background-color: #444444;
+    color: white;
+}
+#btnBorrar:hover {
+    background-color: #666666;
+}
+
+/* --- ESTILOS DEL FOOTER COMPACTO --- */
+footer {
+    width: 100%;
+    text-align: center;
+    padding: 15px 10px; 
+    margin-top: auto; /* Esto lo empuja hacia abajo */
+    background-color: var(--color-bg-contenedor); 
+    border-top: 1px solid var(--color-acento-rojo);
+    box-shadow: 0 -3px 5px rgba(255, 7, 58, 0.2); 
+    color: #999999; 
+    font-size: 0.8em; 
+    line-height: 1.4;
+}
